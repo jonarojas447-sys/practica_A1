@@ -1,0 +1,516 @@
+id_empleado,nombre,edad,genero,departamento,ciudad,salario,fecha_ingreso,evaluacion
+1,Empleado 1,23.0,F,Operaciones,Monterrey,17546.85,2021-01-17,2.0
+2,Empleado 2,52.0,M,Recursos Humanos,Guadalajara,27546.15,2021-05-16,5.0
+3,Empleado 3,47.0,M,Finanzas,Ciudad de México,22207.67,2020-08-03,1.0
+4,Empleado 4,38.0,M,Operaciones,Guadalajara,20303.23,2024-01-03,5.0
+5,Empleado 5,38.0,F,Ventas,Monterrey,21362.91,2019-11-19,
+6,Empleado 6,56.0,F,Operaciones,Ciudad de México,23338.73,2018-04-17,5.0
+7,Empleado 7,23.0,M,Operaciones,Puebla,25700.89,2022-07-24,5.0
+8,Empleado 8,49.0,F,Finanzas,Guadalajara,16001.73,2024-12-01,2.0
+9,Empleado 9,28.0,F,Recursos Humanos,Puebla,15750.47,2022-02-27,5.0
+10,Empleado 10,23.0,F,Finanzas,Monterrey,28628.08,2024-03-10,1.0
+11,Empleado 11,42.0,M,TI,Guadalajara,,2022-04-19,2.0
+12,Empleado 12,60.0,M,Recursos Humanos,Ciudad de México,13498.95,2019-07-28,2.0
+13,Empleado 13,50.0,M,TI,,24662.88,2025-02-09,1.0
+14,Empleado 14,51.0,M,TI,Guadalajara,24780.22,2018-04-09,1.0
+15,Empleado 15,50.0,M,Finanzas,Ciudad de México,12815.71,2023-11-29,1.0
+16,Empleado 16,,F,Operaciones,Puebla,23376.89,2016-09-05,1.0
+17,Empleado 17,41.0,M,TI,Guadalajara,26413.5,2018-06-07,2.0
+18,Empleado 18,25.0,F,Finanzas,Ciudad de México,24246.32,2023-05-24,1.0
+19,Empleado 19,55.0,F,Ventas,guadalajara,25791.89,2020-04-03,1.0
+20,Empleado 20,38.0,M,VENTAS,Guadalajara,13574.39,2025-02-19,5.0
+21,Empleado 21,41.0,F,Ventas,Puebla,23986.24,2025-04-04,1.0
+22,Empleado 22,35.0,F,Ventas,Monterrey,,2016-01-08,1.0
+23,Empleado 23,,F,Operaciones,Ciudad de México,19103.26,2017-09-04,
+24,Empleado 24,58.0,M,Operaciones,Ciudad de México,27223.33,2024-08-31,1.0
+25,Empleado 25,52.0,F,Operaciones,Monterrey,30875.65,2023-04-14,3.0
+26,Empleado 26,47.0,F,Ventas,Ciudad de México,32766.22,2024-03-14,5.0
+27,Empleado 27,36.0,M,VENTAS,Guadalajara,29888.85,2022-01-26,4.0
+28,Empleado 28,54.0,F,TI,Ciudad de México,21341.59,2023-03-11,3.0
+29,Empleado 29,42.0,M,Finanzas,Ciudad de México,24116.32,2022-10-17,1.0
+30,Empleado 30,38.0,M,TI,Puebla,26600.94,2020-08-15,4.0
+31,Empleado 31,38.0,M,Finanzas,Ciudad de México,22727.07,2024-04-17,1.0
+32,Empleado 32,29.0,F,Ventas,Ciudad de México,22784.59,2016-10-22,4.0
+33,Empleado 33,23.0,F,Recursos Humanos,Puebla,26942.52,2018-06-26,3.0
+34,Empleado 34,43.0,F,TI,Ciudad de México,21644.3,2018-02-16,5.0
+35,Empleado 35,57.0,M,Ventas,Puebla,17624.28,2024-07-03,2.0
+36,Empleado 36,22.0,F,Recursos Humanos,Ciudad de México,19513.16,2018-09-10,4.0
+37,Empleado 37,56.0,F,Operaciones,Ciudad de México,25803.46,2017-04-24,3.0
+38,Empleado 38,54.0,F,Ventas,Ciudad de México,22017.96,2024-06-10,3.0
+39,Empleado 39,31.0,M,Finanzas,Monterrey,24041.26,2018-03-24,5.0
+40,Empleado 40,46.0,F,Operaciones,Monterrey,26020.48,2022-06-22,4.0
+41,Empleado 41,26.0,M,Recursos Humanos,Guadalajara,19750.95,2017-11-01,3.0
+42,Empleado 42,51.0,F,Operaciones,Ciudad de México,26537.49,2021-03-04,3.0
+43,Empleado 43,49.0,F,Finanzas,Ciudad de México,24273.06,2017-09-05,4.0
+44,Empleado 44,34.0,F,TI,Monterrey,14591.12,2024-09-28,2.0
+45,Empleado 45,22.0,M,Recursos Humanos,,30653.83,2022-02-19,
+46,Empleado 46,60.0,F,Ventas,Monterrey,18995.53,2023-05-20,3.0
+47,Empleado 47,38.0,F,TI,Monterrey,,2023-08-27,1.0
+48,Empleado 48,57.0,M,Recursos Humanos,puebla,,2023-01-03,1.0
+49,Empleado 49,48.0,M,Recursos Humanos,Guadalajara,15873.73,2022-03-17,3.0
+50,Empleado 50,52.0,M,Ventas,Ciudad de México,22313.04,2024-12-16,4.0
+51,Empleado 51,51.0,M,Finanzas,Guadalajara,20356.9,2018-09-15,4.0
+52,Empleado 52,28.0,F,TI,Puebla,19979.01,2020-05-25,2.0
+53,Empleado 53,35.0,M,Finanzas,Monterrey,25718.21,2017-05-21,3.0
+54,Empleado 54,39.0,F,Operaciones,Monterrey,24039.25,2018-09-23,1.0
+55,Empleado 55,40.0,M,Ventas,Guadalajara,23896.29,2024-09-21,4.0
+56,Empleado 56,21.0,M,Operaciones,Ciudad de México,24458.97,2025-07-30,2.0
+57,Empleado 57,42.0,M,Finanzas,Puebla,25696.81,2021-10-09,4.0
+58,Empleado 58,26.0,M,Recursos Humanos,Puebla,9352.28,2021-02-21,5.0
+59,Empleado 59,51.0,M,Finanzas,Puebla,19813.37,2023-09-28,4.0
+60,Empleado 60,48.0,M, ti ,Puebla,9000.0,2017-11-23,2.0
+61,Empleado 61,58.0,M,Recursos Humanos,Guadalajara,22216.36,2020-01-22,5.0
+62,Empleado 62,51.0,F,Recursos Humanos,Guadalajara,21972.2,2018-04-06,4.0
+63,Empleado 63,35.0,F,Ventas,Ciudad de México,28273.19,2025-02-26,4.0
+64,Empleado 64,,F,RECURSOS HUMANOS,Puebla,29125.81,2017-07-16,5.0
+65,Empleado 65,8.0,M,Recursos Humanos,Monterrey,23216.65,2024-02-10,5.0
+66,Empleado 66,33.0,F,TI,Guadalajara,18997.83,2021-06-30,1.0
+67,Empleado 67,58.0,F,Operaciones,Puebla,24910.97,2021-08-04,5.0
+68,Empleado 68,,F,Recursos Humanos,Monterrey,18832.49,2017-06-25,4.0
+69,Empleado 69,,M,TI,Puebla,21991.64,2023-05-07,2.0
+70,Empleado 70,39.0,M,Ventas,Puebla,27916.82,2023-09-26,2.0
+71,Empleado 71,53.0,M,Recursos Humanos,Ciudad de México,18653.37,2022-09-01,4.0
+72,Empleado 72,27.0,F,TI,Guadalajara,26834.07,2022-06-10,2.0
+73,Empleado 73,39.0,F,Recursos Humanos,Monterrey,26064.41,2024-05-16,3.0
+74,Empleado 74,,F,Finanzas,Puebla,16271.25,2024-06-06,4.0
+75,Empleado 75,48.0,F, finanzas ,Ciudad de México,27843.36,2023-11-02,4.0
+76,Empleado 76,39.0,F,Ventas,Guadalajara,26191.4,2021-04-16,5.0
+77,Empleado 77,33.0,M,Recursos Humanos,Monterrey,22611.56,2022-08-18,1.0
+78,Empleado 78,29.0,M,Ventas,Puebla,17426.06,2022-02-07,2.0
+79,Empleado 79,43.0,M,Finanzas,Ciudad de México,16844.76,2018-07-29,5.0
+80,Empleado 80,48.0,F,Operaciones,Monterrey,18774.02,2023-09-25,3.0
+81,Empleado 81,59.0,F,Operaciones,Guadalajara,25255.57,2016-07-08,2.0
+82,Empleado 82,150.0,M,Operaciones,Ciudad de México,16266.25,2018-03-22,2.0
+83,Empleado 83,26.0,F,Operaciones,Monterrey,24625.07,2024-06-12,2.0
+84,Empleado 84,54.0,F,Finanzas,Guadalajara,14549.47,2022-12-12,3.0
+85,Empleado 85,46.0,F,TI,Monterrey,20775.59,2024-05-08,2.0
+86,Empleado 86,49.0,M,Operaciones,Guadalajara,22657.89,2023-05-23,4.0
+87,Empleado 87,24.0,M,Operaciones,Puebla,36670.78,2022-05-22,3.0
+88,Empleado 88,33.0,F,Operaciones,Ciudad de México,13736.11,2024-12-02,4.0
+89,Empleado 89,52.0,M,Recursos Humanos,Puebla,30832.09,2026-03-06,1.0
+90,Empleado 90,,M,Ventas,Ciudad de México,22899.05,2021-08-07,4.0
+91,Empleado 91,38.0,M,Finanzas,Monterrey,24467.03,N/A,5.0
+92,Empleado 92,53.0,M,Finanzas,Guadalajara,22710.09,2023-01-24,1.0
+93,Empleado 93,55.0,F,Operaciones,Guadalajara,24668.36,2017-01-18,2.0
+94,Empleado 94,36.0,M,TI,Ciudad de México,900000.0,2022-05-08,4.0
+95,Empleado 95,57.0,F,TI,Monterrey,30724.3,2016-08-12,4.0
+96,Empleado 96,32.0,M,Ventas,Ciudad de México,19261.17,2023-10-15,4.0
+97,Empleado 97,30.0,M,Operaciones,Monterrey,28793.41,2020-07-07,3.0
+98,Empleado 98,48.0,M,Recursos Humanos,Monterrey,18133.8,2018-02-06,4.0
+99,Empleado 99,46.0,M,Ventas,Puebla,21638.49,2025-09-11,4.0
+100,Empleado 100,25.0,M,Finanzas,Monterrey,15568.22,N/A,1.0
+101,Empleado 101,54.0,M,FINANZAS,,24730.14,2022-05-25,4.0
+102,Empleado 102,28.0,M,Finanzas,Monterrey,30670.76,2020-12-17,3.0
+103,Empleado 103,,M,Operaciones,Puebla,21535.86,2019-07-21,1.0
+104,Empleado 104,20.0,F,Ventas,Guadalajara,20818.69,2019-05-25,3.0
+105,Empleado 105,53.0,M,TI,Ciudad de México,15312.3,2026-01-28,3.0
+106,Empleado 106,53.0,M,Ventas,Puebla,20624.24,2016-12-23,1.0
+107,Empleado 107,52.0,F,TI,Ciudad de México,12443.23,2019-08-09,5.0
+108,Empleado 108,47.0,M,Operaciones,Monterrey,16522.73,2015-07-23,2.0
+109,Empleado 109,39.0,M,Operaciones,Ciudad de México,23360.72,2021-03-31,2.0
+110,Empleado 110,49.0,M,Ventas,Ciudad de México,29914.08,2019-09-18,3.0
+111,Empleado 111,31.0,M,Recursos Humanos,Puebla,38855.27,2021-07-29,5.0
+112,Empleado 112,52.0,F, ti ,,18480.49,2016-09-25,4.0
+113,Empleado 113,43.0,M,Ventas,Monterrey,30611.8,2017-05-09,4.0
+114,Empleado 114,39.0,F,TI,Monterrey,2000000.0,2016-07-13,2.0
+115,Empleado 115,41.0,M,Ventas,Ciudad de México,21092.51,2020-11-22,5.0
+116,Empleado 116,43.0,M, finanzas ,Ciudad de México,24595.57,2017-10-17,5.0
+117,Empleado 117,21.0,F,Operaciones,Puebla,22371.5,2022-06-18,3.0
+118,Empleado 118,25.0,F,Finanzas,Monterrey,22662.37,2021-05-11,3.0
+119,Empleado 119,30.0,F,Recursos Humanos,Ciudad de México,19550.0,2018-02-17,1.0
+120,Empleado 120,24.0,F,Finanzas,Puebla,13611.34,2025-06-16,4.0
+121,Empleado 121,38.0,F,Ventas,Guadalajara,,2018-09-01,5.0
+122,Empleado 122,48.0,F,Ventas,Ciudad de México,25919.47,2026-02-28,3.0
+123,Empleado 123,47.0,F,TI,Puebla,20339.8,2020-01-26,3.0
+124,Empleado 124,39.0,F,TI,Ciudad de México,18423.47,2021-03-08,3.0
+125,Empleado 125,55.0,M,Operaciones,Monterrey,22051.03,2021-04-11,1.0
+126,Empleado 126,43.0,F,OPERACIONES,Puebla,26769.59,2020-12-31,4.0
+127,Empleado 127,23.0,F,Operaciones,Monterrey,23082.18,2021-01-09,4.0
+128,Empleado 128,52.0,F,Recursos Humanos,Monterrey,18063.67,2021-12-08,5.0
+129,Empleado 129,44.0,M,Finanzas,Guadalajara,29357.76,2021-06-18,5.0
+130,Empleado 130,,F,Recursos Humanos,Ciudad de México,31475.11,2020-03-15,3.0
+131,Empleado 131,43.0,M,Finanzas,Monterrey,24967.34,2018-02-04,
+132,Empleado 132,43.0,F,Recursos Humanos,Puebla,27841.98,2020-05-17,3.0
+133,Empleado 133,,F,Recursos Humanos,Ciudad de México,29451.76,2019-05-27,4.0
+134,Empleado 134,43.0,F,Recursos Humanos,Puebla,,2017-04-22,4.0
+135,Empleado 135,,F,Recursos Humanos,Guadalajara,25684.6,2015-08-29,5.0
+136,Empleado 136,32.0,M,Ventas,Monterrey,25590.08,2025-02-27,4.0
+137,Empleado 137,45.0,F,Recursos Humanos,Ciudad de México,25117.96,2018-08-23,1.0
+138,Empleado 138,21.0,F,TI,Monterrey,15415.97,2023-11-26,1.0
+139,Empleado 139,,M,Recursos Humanos,Ciudad de México,26204.34,2024-03-17,3.0
+140,Empleado 140,999.0,M, finanzas ,Guadalajara,,2017-10-11,3.0
+141,Empleado 141,61.0,M,Operaciones,Monterrey,17232.4,2025-08-04,4.0
+142,Empleado 142,29.0,M,TI,Ciudad de México,29821.39,2017-03-09,3.0
+143,Empleado 143,31.0,M,Operaciones,Guadalajara,27041.32,2018-01-08,3.0
+144,Empleado 144,37.0,F,Operaciones,Monterrey,30924.39,2015-08-08,5.0
+145,Empleado 145,61.0,M,TI,,20369.95,2019-02-16,2.0
+146,Empleado 146,55.0,F,Finanzas,guadalajara,15086.51,2016-11-30,3.0
+147,Empleado 147,21.0,F,Finanzas,Guadalajara,20557.38,2025-01-19,3.0
+148,Empleado 148,29.0,M,Recursos Humanos,Monterrey,22612.19,2016-09-24,3.0
+149,Empleado 149,54.0,M,Recursos Humanos,Puebla,22473.93,2024-08-08,5.0
+150,Empleado 150,22.0,M,Operaciones,Puebla,28802.08,2022-12-10,5.0
+151,Empleado 151,55.0,F,TI,Ciudad de México,19832.38,2024-12-12,3.0
+152,Empleado 152,31.0,M,Finanzas,Ciudad de México,24112.21,2021-12-31,3.0
+153,Empleado 153,58.0,F,Finanzas,Ciudad de México,16068.24,2018-04-02,3.0
+154,Empleado 154,,M,Operaciones,Monterrey,24701.9,2023-06-10,1.0
+155,Empleado 155,38.0,M,TI,Ciudad de México,22018.65,2017-06-18,3.0
+156,Empleado 156,47.0,M,Finanzas,Ciudad de México,17501.12,2019-10-17,2.0
+157,Empleado 157,25.0,M,Ventas,Puebla,,2019-07-20,1.0
+158,Empleado 158,43.0,M,Operaciones,Puebla,20894.95,2016-03-16,1.0
+159,Empleado 159,41.0,F,TI,Puebla,20379.07,2021-09-03,3.0
+160,Empleado 160,52.0,F,TI,Guadalajara,32628.05,2022-08-13,1.0
+161,Empleado 161,61.0,F,Finanzas,,21409.32,2015-08-09,4.0
+162,Empleado 162,47.0,M,Finanzas,Monterrey,20536.62,2020-04-28,3.0
+163,Empleado 163,37.0,F,Operaciones,Ciudad de México,0.0,2019-09-14,2.0
+164,Empleado 164,37.0,F,FINANZAS,Monterrey,,2023-02-19,4.0
+165,Empleado 165,37.0,M,Finanzas,Monterrey,20421.56,2024-01-04,3.0
+166,Empleado 166,54.0,M,Ventas,Guadalajara,17884.88,2024-07-01,4.0
+167,Empleado 167,33.0,M,Ventas,Puebla,30290.25,2023-12-03,4.0
+168,Empleado 168,27.0,M, ti ,Monterrey,21010.37,2024-03-23,1.0
+169,Empleado 169,34.0,M,Operaciones,monterrey,29730.67,2018-04-11,2.0
+170,Empleado 170,20.0,F,Operaciones,Monterrey,22370.23,2025-09-15,3.0
+171,Empleado 171,24.0,M,Recursos Humanos,Puebla,22223.37,2019-07-18,5.0
+172,Empleado 172,23.0,M,Recursos Humanos,Monterrey,21467.22,2016-02-03,1.0
+173,Empleado 173,52.0,M,TI,Guadalajara,22022.78,2018-01-27,1.0
+174,Empleado 174,50.0,F,Ventas,Puebla,32312.77,2021-12-26,5.0
+175,Empleado 175,49.0,M,Ventas,Monterrey,9000.0,2025-09-09,5.0
+176,Empleado 176,39.0,M,TI,,9990.73,2017-05-02,1.0
+177,Empleado 177,50.0,M,TI,Ciudad de México,18740.98,2026-04-19,3.0
+178,Empleado 178,26.0,F,Ventas,Guadalajara,22087.17,2018-12-25,4.0
+179,Empleado 179,57.0,M,TI,Puebla,26140.63,2019-02-04,1.0
+180,Empleado 180,41.0,M,Ventas,Monterrey,24838.52,2024-04-05,2.0
+181,Empleado 181,59.0,M,Recursos Humanos,Puebla,19694.52,2018-05-08,2.0
+182,Empleado 182,26.0,F,Operaciones,Ciudad de México,28114.26,2024-06-09,4.0
+183,Empleado 183,40.0,M,Recursos Humanos,Ciudad de México,28181.17,2023-11-24,2.0
+184,Empleado 184,49.0,M,Finanzas,Puebla,,2017-07-28,3.0
+185,Empleado 185,40.0,F,Finanzas,Guadalajara,27775.95,2015-10-09,2.0
+186,Empleado 186,38.0,M,TI,Monterrey,23635.87,2023-06-24,4.0
+187,Empleado 187,26.0,F,Ventas,Guadalajara,18631.1,2016-05-23,1.0
+188,Empleado 188,36.0,M,Finanzas,Guadalajara,26186.9,2016-06-24,2.0
+189,Empleado 189,30.0,F,Finanzas,Puebla,22663.68,2018-01-12,2.0
+190,Empleado 190,32.0,M,Ventas,Ciudad de México,22008.04,2024-10-27,5.0
+191,Empleado 191,48.0,M,Finanzas,Puebla,30837.72,2023-02-07,5.0
+192,Empleado 192,46.0,M,TI,Puebla,9000.0,2019-01-08,3.0
+193,Empleado 193,45.0,M,Ventas,Monterrey,13493.89,2015-07-22,1.0
+194,Empleado 194,35.0,M,Recursos Humanos,Guadalajara,14877.58,N/A,4.0
+195,Empleado 195,60.0,F,Finanzas,Ciudad de México,19820.44,2021-10-19,3.0
+196,Empleado 196,23.0,F,Recursos Humanos,Monterrey,20472.35,2023-10-18,5.0
+197,Empleado 197,34.0,M,Recursos Humanos,Guadalajara,12956.05,2015-12-22,2.0
+198,Empleado 198,24.0,M,Operaciones,Ciudad de México,16089.05,2023-05-09,5.0
+199,Empleado 199,34.0,F,Operaciones,Guadalajara,16834.95,2022-08-22,5.0
+200,Empleado 200,60.0,F,Recursos Humanos,Puebla,36744.54,2015-12-05,2.0
+201,Empleado 201,35.0,M,Operaciones,Guadalajara,,2020-04-10,4.0
+202,Empleado 202,58.0,M,Finanzas,Ciudad de México,19529.5,2023-06-24,2.0
+203,Empleado 203,40.0,F,Operaciones,Monterrey,19818.5,2026-04-10,2.0
+204,Empleado 204,,F, recursos humanos ,Ciudad de México,15104.78,2021-09-10,2.0
+205,Empleado 205,39.0,F,Recursos Humanos,Puebla,10551.22,2015-09-12,4.0
+206,Empleado 206,31.0,M,Operaciones,Puebla,21298.72,2021-08-31,2.0
+207,Empleado 207,52.0,F, finanzas ,Puebla,16012.89,2018-10-14,4.0
+208,Empleado 208,60.0,M,Recursos Humanos,Puebla,21490.9,2023-08-09,3.0
+209,Empleado 209,31.0,F,TI,Ciudad de México,12398.76,2017-12-19,4.0
+210,Empleado 210,52.0,F,Operaciones,Ciudad de México,17428.15,2017-12-18,5.0
+211,Empleado 211,30.0,M,Recursos Humanos,Guadalajara,22891.76,2019-10-09,
+212,Empleado 212,,M,Recursos Humanos,Guadalajara,24197.26,2018-01-02,5.0
+213,Empleado 213,53.0,M,Finanzas,Puebla,24504.83,2020-02-02,1.0
+214,Empleado 214,38.0,M, operaciones ,Monterrey,14077.07,2022-04-02,3.0
+215,Empleado 215,50.0,M,Ventas,Monterrey,27128.11,2018-05-16,2.0
+216,Empleado 216,,M,Ventas,Puebla,17198.73,2017-04-28,4.0
+217,Empleado 217,23.0,M,FINANZAS,Monterrey,25797.15,2017-04-05,4.0
+218,Empleado 218,24.0,F,Recursos Humanos,Guadalajara,21936.17,2024-01-13,5.0
+219,Empleado 219,38.0,F,Operaciones,Guadalajara,13741.68,2019-01-13,3.0
+220,Empleado 220,57.0,M,Finanzas,Monterrey,20102.81,2026-04-15,5.0
+221,Empleado 221,,F,Recursos Humanos,Ciudad de México,24192.18,2020-02-29,2.0
+222,Empleado 222,39.0,M,Finanzas,Monterrey,25677.79,2020-03-03,2.0
+223,Empleado 223,49.0,M,Operaciones,Monterrey,21154.07,2022-05-30,2.0
+224,Empleado 224,130.0,F,Recursos Humanos,Monterrey,31190.67,2015-08-11,3.0
+225,Empleado 225,50.0,M,Finanzas,Monterrey,28045.06,2016-10-22,4.0
+226,Empleado 226,32.0,F,Operaciones,Puebla,20460.08,2025-11-30,5.0
+227,Empleado 227,53.0,M,Ventas,Puebla,26500.73,2024-01-30,2.0
+228,Empleado 228,44.0,F,Operaciones,Monterrey,33602.76,2024-02-02,2.0
+229,Empleado 229,42.0,F,Ventas,Guadalajara,33762.91,2016-08-25,5.0
+230,Empleado 230,27.0,M,TI,Ciudad de México,14632.0,2020-09-25,3.0
+231,Empleado 231,39.0,M,Operaciones,Puebla,16440.8,N/A,2.0
+232,Empleado 232,55.0,F,Recursos Humanos,Puebla,30909.51,2017-08-05,5.0
+233,Empleado 233,20.0,M,Operaciones,Monterrey,15650.31,2018-01-19,3.0
+234,Empleado 234,51.0,M,Recursos Humanos,Puebla,14064.75,2025-05-16,5.0
+235,Empleado 235,40.0,F,Recursos Humanos,Puebla,19082.84,2024-10-26,5.0
+236,Empleado 236,50.0,M,TI,Puebla,24521.36,2022-01-25,5.0
+237,Empleado 237,47.0,M,Ventas,Monterrey,21385.62,2022-09-06,3.0
+238,Empleado 238,38.0,F,Ventas,ciudad de méxico,18096.62,2018-04-10,4.0
+239,Empleado 239,32.0,M,TI,Ciudad de México,17954.73,2024-08-24,5.0
+240,Empleado 240,46.0,M,Ventas,Ciudad de México,17725.98,2022-04-29,2.0
+241,Empleado 241,25.0,M,Finanzas,Guadalajara,16722.94,2023-10-12,1.0
+242,Empleado 242,44.0,M,Recursos Humanos,Monterrey,35689.8,2024-04-17,2.0
+243,Empleado 243,23.0,M,Operaciones,Guadalajara,,2024-06-20,4.0
+244,Empleado 244,47.0,F,Finanzas,Ciudad de México,27320.55,2024-03-22,3.0
+245,Empleado 245,46.0,M,Operaciones,Ciudad de México,19065.54,2020-03-30,1.0
+246,Empleado 246,23.0,F,Operaciones,Puebla,20884.26,2021-11-28,3.0
+247,Empleado 247,51.0,M,Operaciones,Puebla,,2021-08-20,1.0
+248,Empleado 248,37.0,F,Finanzas,Guadalajara,9000.0,2021-02-28,3.0
+249,Empleado 249,53.0,F,TI,Puebla,13731.94,2018-05-04,3.0
+250,Empleado 250,21.0,F,Operaciones,Monterrey,11136.29,2017-01-13,
+251,Empleado 251,27.0,M,TI,Puebla,9000.0,2020-08-26,3.0
+252,Empleado 252,40.0,F,Finanzas,Puebla,14827.85,2019-05-28,3.0
+253,Empleado 253,27.0,F,Ventas,Monterrey,29949.73,2018-05-14,4.0
+254,Empleado 254,33.0,M,Recursos Humanos,Guadalajara,21733.38,N/A,4.0
+255,Empleado 255,47.0,M,Recursos Humanos,Monterrey,29743.38,2024-11-19,5.0
+256,Empleado 256,26.0,F,Ventas,Guadalajara,24465.9,2015-09-24,2.0
+257,Empleado 257,48.0,M,TI,Guadalajara,26695.35,2024-07-21,3.0
+258,Empleado 258,,F,Finanzas,Monterrey,16594.62,2021-11-21,2.0
+259,Empleado 259,27.0,F,Finanzas,Monterrey,25143.71,2019-04-17,3.0
+260,Empleado 260,44.0,M,Operaciones,Monterrey,26372.29,2021-12-24,1.0
+261,Empleado 261,53.0,F,TI,Guadalajara,18540.12,2023-09-17,3.0
+262,Empleado 262,27.0,M,Operaciones,Guadalajara,25357.24,2016-05-16,1.0
+263,Empleado 263,,M,Finanzas,Ciudad de México,25397.13,2025-07-24,3.0
+264,Empleado 264,58.0,M,Operaciones,Monterrey,750000.0,2023-09-06,5.0
+265,Empleado 265,61.0,F,TI,Monterrey,15263.39,2015-08-15,5.0
+266,Empleado 266,44.0,M,Ventas,Puebla,14895.23,2018-06-17,3.0
+267,Empleado 267,,M,Ventas,monterrey,22519.03,2025-05-24,1.0
+268,Empleado 268,34.0,F,TI,Guadalajara,23962.06,2018-03-11,2.0
+269,Empleado 269,45.0,F, operaciones ,Ciudad de México,17244.85,2015-11-16,1.0
+270,Empleado 270,44.0,F,Ventas,Ciudad de México,22159.51,2025-04-11,4.0
+271,Empleado 271,32.0,M,TI,guadalajara,25423.22,2021-11-12,5.0
+272,Empleado 272,20.0,M,Ventas,Guadalajara,25709.14,2021-04-13,3.0
+273,Empleado 273,26.0,F,Operaciones,Guadalajara,31311.28,2024-12-01,
+274,Empleado 274,60.0,M,Recursos Humanos,Guadalajara,29661.88,2024-03-02,1.0
+275,Empleado 275,37.0,M,Recursos Humanos,Puebla,15992.25,2024-06-16,5.0
+276,Empleado 276,40.0,M,Recursos Humanos,Ciudad de México,32101.52,2024-05-01,2.0
+277,Empleado 277,39.0,F,Recursos Humanos,Guadalajara,18814.14,2021-12-24,1.0
+278,Empleado 278,52.0,F,Recursos Humanos,Ciudad de México,28269.24,2021-04-30,1.0
+279,Empleado 279,22.0,F,Ventas,Guadalajara,22407.92,N/A,2.0
+280,Empleado 280,23.0,M,Operaciones,Monterrey,19527.1,2023-03-18,4.0
+281,Empleado 281,31.0,M,Recursos Humanos,Ciudad de México,11153.82,2024-04-04,5.0
+282,Empleado 282,40.0,M,Recursos Humanos,Guadalajara,20970.61,2017-09-29,2.0
+283,Empleado 283,48.0,F,TI,Ciudad de México,12643.7,2024-01-18,4.0
+284,Empleado 284,40.0,F,Operaciones,Puebla,27803.8,2016-07-17,1.0
+285,Empleado 285,38.0,F,TI,Monterrey,31100.76,2020-07-08,1.0
+286,Empleado 286,59.0,M,Ventas,Ciudad de México,17218.53,2017-09-03,1.0
+287,Empleado 287,26.0,F,Operaciones,Ciudad de México,23811.82,2019-06-20,5.0
+288,Empleado 288,44.0,M,TI,Ciudad de México,17647.65,2023-06-18,3.0
+289,Empleado 289,42.0,M,Ventas,Guadalajara,18229.09,2019-11-05,5.0
+290,Empleado 290,39.0,F,Recursos Humanos,Puebla,26646.97,2023-05-17,1.0
+291,Empleado 291,53.0,F,TI,Monterrey,21768.77,2025-01-19,1.0
+292,Empleado 292,31.0,F,Operaciones,Puebla,,2023-08-02,5.0
+293,Empleado 293,60.0,M,Finanzas,Guadalajara,19106.61,2023-05-11,1.0
+294,Empleado 294,33.0,M,Ventas,Guadalajara,27996.02,2024-11-15,1.0
+295,Empleado 295,42.0,F,Operaciones,Guadalajara,22584.48,2026-01-28,3.0
+296,Empleado 296,41.0,F,Finanzas,Ciudad de México,26774.67,2016-02-25,4.0
+297,Empleado 297,55.0,M,TI,Puebla,19317.05,2020-10-17,2.0
+298,Empleado 298,38.0,F,Recursos Humanos,,21702.65,2021-12-29,3.0
+299,Empleado 299,31.0,F,Finanzas,,21307.01,2016-04-19,4.0
+300,Empleado 300,20.0,F,VENTAS,Monterrey,16983.66,2023-11-28,3.0
+301,Empleado 301,35.0,F,Recursos Humanos,Ciudad de México,25972.49,2021-12-26,2.0
+302,Empleado 302,54.0,F,Finanzas,Guadalajara,25901.49,2017-03-14,1.0
+303,Empleado 303,20.0,M,Recursos Humanos,Guadalajara,25561.33,2019-07-07,3.0
+304,Empleado 304,57.0,M,Operaciones,guadalajara,31221.79,2022-01-10,5.0
+305,Empleado 305,42.0,M,Recursos Humanos,Ciudad de México,30696.07,2023-07-29,4.0
+306,Empleado 306,25.0,M,Recursos Humanos,Ciudad de México,19750.33,2025-12-14,5.0
+307,Empleado 307,,M,TI,Ciudad de México,24238.31,2025-05-31,1.0
+308,Empleado 308,43.0,F,TI,Guadalajara,18258.4,2024-08-01,1.0
+309,Empleado 309,33.0,F,Finanzas,Ciudad de México,22140.13,2017-11-05,3.0
+310,Empleado 310,24.0,M,Operaciones,Puebla,18401.5,2019-06-09,1.0
+311,Empleado 311,47.0,F,Finanzas,Ciudad de México,31720.42,2021-08-28,3.0
+312,Empleado 312,48.0,M,TI,Monterrey,,2017-11-20,5.0
+313,Empleado 313,24.0,M,Recursos Humanos,Monterrey,20691.83,2024-08-06,2.0
+314,Empleado 314,31.0,F,Operaciones,Guadalajara,29161.71,2024-01-21,3.0
+315,Empleado 315,30.0,M,Operaciones,Puebla,9000.0,2022-02-04,4.0
+316,Empleado 316,47.0,M,TI,Ciudad de México,9915.38,2016-06-08,1.0
+317,Empleado 317,50.0,F,Recursos Humanos,Ciudad de México,26775.03,2019-09-15,5.0
+318,Empleado 318,50.0,F,Finanzas,Guadalajara,22362.81,2017-02-25,2.0
+319,Empleado 319,59.0,M,Finanzas,Ciudad de México,23502.68,2023-08-28,5.0
+320,Empleado 320,52.0,M,TI,Guadalajara,14041.62,2017-03-07,4.0
+321,Empleado 321,33.0,F,Ventas,Guadalajara,21860.6,2025-07-20,1.0
+322,Empleado 322,24.0,M,TI,Puebla,34021.06,2023-11-17,4.0
+323,Empleado 323,45.0,F,Finanzas,Guadalajara,26945.2,2020-09-09,1.0
+324,Empleado 324,58.0,M,Operaciones,Puebla,23018.24,2025-10-14,3.0
+325,Empleado 325,60.0,M,Operaciones,Puebla,19365.68,2017-01-27,5.0
+326,Empleado 326,29.0,F,Ventas,Puebla,19632.56,2016-12-22,5.0
+327,Empleado 327,29.0,M,Recursos Humanos,Ciudad de México,9224.81,2020-06-28,5.0
+328,Empleado 328,21.0,M,Ventas,Puebla,23545.84,2023-01-13,3.0
+329,Empleado 329,25.0,M,Recursos Humanos,Monterrey,27072.9,2025-04-07,3.0
+330,Empleado 330,43.0,F,TI,Puebla,12546.28,2019-08-28,2.0
+331,Empleado 331,,F,Finanzas,Guadalajara,18031.5,2020-07-13,5.0
+332,Empleado 332,35.0,F, recursos humanos ,Puebla,15055.21,2018-02-18,3.0
+333,Empleado 333,33.0,F,Finanzas,Monterrey,16207.89,2019-11-01,4.0
+334,Empleado 334,54.0,F,Operaciones,Ciudad de México,22320.89,2024-12-12,2.0
+335,Empleado 335,39.0,M,Finanzas,Guadalajara,9493.59,2025-01-07,4.0
+336,Empleado 336,53.0,M,Operaciones,Ciudad de México,25685.62,2017-11-28,2.0
+337,Empleado 337,60.0,M,Recursos Humanos,Puebla,26523.13,2024-08-13,4.0
+338,Empleado 338,33.0,F,TI,Guadalajara,20493.38,N/A,1.0
+339,Empleado 339,,F,Recursos Humanos,Ciudad de México,9000.0,2025-03-10,1.0
+340,Empleado 340,60.0,M,Finanzas,Monterrey,16021.49,2018-06-23,2.0
+341,Empleado 341,46.0,F,Finanzas,Guadalajara,29397.41,2015-10-24,3.0
+342,Empleado 342,,M, ventas ,Ciudad de México,9000.0,2021-07-28,4.0
+343,Empleado 343,46.0,M,Ventas,Puebla,19914.86,2025-09-20,2.0
+344,Empleado 344,41.0,F,Finanzas,Puebla,14920.0,2016-11-15,1.0
+345,Empleado 345,58.0,F,Ventas,Monterrey,26827.42,2024-04-24,2.0
+346,Empleado 346,30.0,F,Operaciones,Monterrey,17949.32,2020-08-22,3.0
+347,Empleado 347,61.0,F,Operaciones,Guadalajara,24423.72,2015-09-17,3.0
+348,Empleado 348,59.0,F,Recursos Humanos,Monterrey,25392.76,2018-04-19,4.0
+349,Empleado 349,27.0,M,Recursos Humanos,Monterrey,33017.36,2025-10-31,2.0
+350,Empleado 350,26.0,M,Finanzas,Ciudad de México,20782.35,2017-06-25,4.0
+351,Empleado 351,42.0,M,Ventas,Ciudad de México,24256.27,2024-08-04,4.0
+352,Empleado 352,21.0,M,TI,Guadalajara,,2018-04-01,4.0
+353,Empleado 353,32.0,M, finanzas ,Guadalajara,29142.48,2019-08-20,3.0
+354,Empleado 354,38.0,F,OPERACIONES,Ciudad de México,17436.95,2023-03-24,5.0
+355,Empleado 355,60.0,F,TI,Ciudad de México,18635.48,N/A,2.0
+356,Empleado 356,61.0,M,FINANZAS,Puebla,21866.51,2025-01-22,4.0
+357,Empleado 357,26.0,F,TI,Guadalajara,12622.69,2015-09-09,1.0
+358,Empleado 358,57.0,F,Ventas,Monterrey,,2023-10-05,1.0
+359,Empleado 359,23.0,M,Ventas,Monterrey,27804.8,2023-01-01,5.0
+360,Empleado 360,51.0,M,TI,Monterrey,23757.6,2020-11-27,3.0
+361,Empleado 361,55.0,M,Ventas,Monterrey,12466.61,2019-01-29,4.0
+362,Empleado 362,57.0,M,Ventas,Guadalajara,21257.14,2020-11-18,4.0
+363,Empleado 363,29.0,F,TI,Puebla,26452.17,2020-11-18,4.0
+364,Empleado 364,57.0,M,TI,guadalajara,10732.07,2020-01-18,2.0
+365,Empleado 365,24.0,M,Finanzas,Puebla,15551.4,2017-01-29,1.0
+366,Empleado 366,41.0,M,Ventas,Guadalajara,27259.26,2022-01-26,1.0
+367,Empleado 367,39.0,M,TI,Ciudad de México,23620.57,2017-05-10,5.0
+368,Empleado 368,33.0,M,Finanzas,Puebla,,2017-11-04,2.0
+369,Empleado 369,20.0,F,Operaciones,Ciudad de México,33156.97,2015-12-19,3.0
+370,Empleado 370,52.0,F,Recursos Humanos,Puebla,24811.32,2016-06-25,3.0
+371,Empleado 371,34.0,F,Operaciones,Ciudad de México,25947.33,2017-09-21,1.0
+372,Empleado 372,47.0,F,TI,Ciudad de México,,2023-09-02,3.0
+373,Empleado 373,37.0,F,Finanzas,Monterrey,20717.17,2017-12-24,1.0
+374,Empleado 374,35.0,F,Finanzas,Puebla,17212.7,2018-05-22,1.0
+375,Empleado 375,57.0,M,Operaciones,Guadalajara,,2023-03-18,1.0
+376,Empleado 376,23.0,M,Operaciones,Ciudad de México,24633.95,2019-01-07,5.0
+377,Empleado 377,50.0,M,Operaciones,,18839.71,2023-08-09,3.0
+378,Empleado 378,51.0,M,Recursos Humanos,Puebla,,2020-09-09,5.0
+379,Empleado 379,35.0,M,Finanzas,Monterrey,35859.07,2017-09-26,3.0
+380,Empleado 380,31.0,M,Finanzas,Ciudad de México,23961.06,2024-04-19,2.0
+381,Empleado 381,20.0,F,Operaciones,Guadalajara,17606.29,2022-09-12,4.0
+382,Empleado 382,59.0,M,TI,Guadalajara,27495.58,2017-10-02,5.0
+383,Empleado 383,59.0,F,TI,Ciudad de México,21345.13,2021-06-09,3.0
+384,Empleado 384,30.0,F,Operaciones,Puebla,20482.71,2015-12-21,1.0
+385,Empleado 385,21.0,M,TI,Monterrey,25373.64,2026-03-31,2.0
+386,Empleado 386,25.0,M,TI,Ciudad de México,14248.71,2018-07-18,5.0
+387,Empleado 387,22.0,F,Finanzas,Monterrey,,2017-07-20,3.0
+388,Empleado 388,54.0,F,TI,Guadalajara,33477.73,2016-06-06,5.0
+389,Empleado 389,57.0,F,Operaciones,Ciudad de México,24797.07,2024-08-22,
+390,Empleado 390,26.0,F,Operaciones,Guadalajara,19742.73,2015-09-19,1.0
+391,Empleado 391,51.0,F,TI,Ciudad de México,18957.37,2022-02-06,5.0
+392,Empleado 392,27.0,M,Finanzas,Ciudad de México,19537.96,2022-07-14,4.0
+393,Empleado 393,35.0,M,Operaciones,Puebla,20476.22,2022-07-01,4.0
+394,Empleado 394,45.0,M,Recursos Humanos,Monterrey,19733.16,2019-06-13,5.0
+395,Empleado 395,50.0,M,TI,Ciudad de México,27497.87,2019-03-22,1.0
+396,Empleado 396,56.0,M, finanzas ,Puebla,11600.75,2021-03-21,5.0
+397,Empleado 397,21.0,M,Recursos Humanos,Monterrey,27172.0,2025-07-26,2.0
+398,Empleado 398,28.0,F,Recursos Humanos,Puebla,19721.88,2015-09-09,5.0
+399,Empleado 399,31.0,F,Ventas,Monterrey,24261.69,2023-12-08,1.0
+400,Empleado 400,33.0,M,TI,Guadalajara,15238.07,2025-04-27,3.0
+401,Empleado 401,61.0,F,Operaciones,Monterrey,,2019-11-21,4.0
+402,Empleado 402,52.0,F,TI,Monterrey,29473.81,2021-11-19,1.0
+403,Empleado 403,33.0,F,TI,Monterrey,27757.54,2019-09-10,1.0
+404,Empleado 404,60.0,M,TI,Ciudad de México,12911.47,2016-11-20,5.0
+405,Empleado 405,40.0,F,Ventas,Guadalajara,,2025-04-13,1.0
+406,Empleado 406,41.0,M,Ventas,Ciudad de México,24429.13,2023-04-08,4.0
+407,Empleado 407,38.0,F,TI,Guadalajara,12368.37,2020-10-04,5.0
+408,Empleado 408,26.0,F,Operaciones,Ciudad de México,21854.22,2017-11-01,4.0
+409,Empleado 409,59.0,F,Ventas,Ciudad de México,24187.21,2019-11-08,3.0
+410,Empleado 410,20.0,F,TI,Puebla,25336.45,2022-03-15,3.0
+411,Empleado 411,27.0,M,Ventas,Ciudad de México,23063.57,2019-10-02,4.0
+412,Empleado 412,29.0,F,Finanzas,Puebla,23747.39,2015-10-05,3.0
+413,Empleado 413,31.0,F,TI,Ciudad de México,30841.67,2021-02-25,3.0
+414,Empleado 414,25.0,M,Recursos Humanos,Puebla,29356.2,2016-10-19,1.0
+415,Empleado 415,20.0,M,Finanzas,Guadalajara,9000.0,2017-12-01,4.0
+416,Empleado 416,48.0,F,Recursos Humanos,Monterrey,20095.37,2023-01-30,4.0
+417,Empleado 417,60.0,M,Recursos Humanos,Guadalajara,21012.09,2023-08-22,4.0
+418,Empleado 418,25.0,M,Finanzas,Guadalajara,11487.41,2018-01-09,1.0
+419,Empleado 419,32.0,F,Operaciones,Guadalajara,22565.1,2024-02-04,4.0
+420,Empleado 420,41.0,M,Finanzas,Monterrey,29492.55,2022-09-12,4.0
+421,Empleado 421,58.0,M,Operaciones,Guadalajara,15480.59,2023-10-17,1.0
+422,Empleado 422,49.0,M,Operaciones,Monterrey,24018.41,2019-10-16,5.0
+423,Empleado 423,52.0,F,Finanzas,Puebla,16505.06,2023-02-28,3.0
+424,Empleado 424,44.0,F,Recursos Humanos,Guadalajara,17968.53,2019-03-25,3.0
+425,Empleado 425,37.0,F,TI,Guadalajara,30864.36,2016-03-31,4.0
+426,Empleado 426,28.0,M,Operaciones,Ciudad de México,18744.65,2017-05-20,3.0
+427,Empleado 427,-3.0,M,Recursos Humanos,guadalajara,24773.27,2016-02-09,3.0
+428,Empleado 428,53.0,F,Operaciones,Ciudad de México,10772.69,2026-01-25,2.0
+429,Empleado 429,21.0,F,TI,Ciudad de México,33173.91,2021-06-02,5.0
+430,Empleado 430,50.0,M,Recursos Humanos,Puebla,25615.91,2023-12-16,5.0
+431,Empleado 431,23.0,M,Finanzas,Ciudad de México,20905.0,2016-06-06,1.0
+432,Empleado 432,51.0,M,Ventas,Guadalajara,25453.28,2018-08-27,4.0
+433,Empleado 433,54.0,F,Ventas,Puebla,13541.08,2022-11-17,1.0
+434,Empleado 434,25.0,M,Finanzas,Puebla,29095.18,2020-04-02,2.0
+435,Empleado 435,38.0,F,TI,Ciudad de México,20056.09,2019-10-20,5.0
+436,Empleado 436,25.0,M,Ventas,Ciudad de México,20775.58,2020-12-26,1.0
+437,Empleado 437,43.0,F,Finanzas,Guadalajara,19050.07,2021-03-20,2.0
+438,Empleado 438,58.0,F,Recursos Humanos,Monterrey,18516.09,2025-09-26,2.0
+439,Empleado 439,23.0,F,TI,Puebla,26168.02,2021-06-14,4.0
+440,Empleado 440,36.0,M,Operaciones,Ciudad de México,23535.44,2022-07-29,3.0
+441,Empleado 441,60.0,M,Recursos Humanos,Ciudad de México,25910.49,2017-07-04,3.0
+442,Empleado 442,32.0,F,Finanzas,Guadalajara,,2016-12-31,5.0
+443,Empleado 443,25.0,M,Operaciones,Puebla,25079.2,2018-03-28,3.0
+444,Empleado 444,40.0,F,Finanzas,Ciudad de México,19486.91,2025-12-31,4.0
+445,Empleado 445,41.0,F,Ventas,Guadalajara,35378.39,2017-04-04,1.0
+446,Empleado 446,47.0,F, ventas ,Ciudad de México,12592.42,2022-01-21,2.0
+447,Empleado 447,33.0,M,Operaciones,Ciudad de México,29565.62,2021-11-03,5.0
+448,Empleado 448,60.0,F,Operaciones,Puebla,30207.44,2016-02-20,5.0
+449,Empleado 449,41.0,M,Recursos Humanos,Ciudad de México,16887.05,2016-12-22,4.0
+450,Empleado 450,32.0,F,Ventas,Guadalajara,35375.64,2025-10-13,2.0
+451,Empleado 451,60.0,F,TI,Puebla,27972.94,2022-06-14,1.0
+452,Empleado 452,58.0,F,Ventas,Monterrey,27826.83,2018-03-31,5.0
+453,Empleado 453,40.0,M,Ventas,Ciudad de México,22168.13,2020-07-08,4.0
+454,Empleado 454,21.0,F,TI,Guadalajara,1500000.0,2023-07-22,2.0
+455,Empleado 455,45.0,M,Finanzas,Puebla,20743.55,2020-09-02,3.0
+456,Empleado 456,43.0,M,Ventas,Guadalajara,24343.18,2016-12-25,4.0
+457,Empleado 457,26.0,F,Operaciones,Monterrey,30407.12,2023-12-04,3.0
+458,Empleado 458,46.0,M,Finanzas,Monterrey,23087.89,2018-04-14,5.0
+459,Empleado 459,55.0,M,TI,Monterrey,16531.34,2018-05-29,1.0
+460,Empleado 460,24.0,F,Finanzas,Ciudad de México,,2016-10-11,2.0
+461,Empleado 461,50.0,F,RECURSOS HUMANOS,Puebla,27526.9,2023-02-13,1.0
+462,Empleado 462,25.0,F,TI,Puebla,25927.96,2024-01-02,4.0
+463,Empleado 463,51.0,M,Ventas,Ciudad de México,26472.99,2020-06-04,4.0
+464,Empleado 464,37.0,F,Ventas,Puebla,20374.43,2020-08-07,5.0
+465,Empleado 465,20.0,M,Operaciones,Puebla,16426.06,2021-11-30,3.0
+466,Empleado 466,60.0,M,Ventas,Monterrey,16790.84,2017-12-04,
+467,Empleado 467,26.0,M,Recursos Humanos,Guadalajara,12187.22,2017-09-17,3.0
+468,Empleado 468,45.0,F,TI,Guadalajara,23421.69,2023-09-06,1.0
+469,Empleado 469,27.0,M,Recursos Humanos,Puebla,21499.31,2017-10-01,4.0
+470,Empleado 470,59.0,F,Ventas,Ciudad de México,19360.07,2023-11-04,4.0
+471,Empleado 471,51.0,F,Operaciones,Puebla,9000.0,2021-12-07,5.0
+472,Empleado 472,53.0,F,Recursos Humanos,Puebla,14516.1,2026-01-14,2.0
+473,Empleado 473,38.0,F,Finanzas,Monterrey,28725.04,2022-08-29,2.0
+474,Empleado 474,39.0,F,TI,Guadalajara,18012.24,2015-12-29,1.0
+475,Empleado 475,46.0,F,Operaciones,Monterrey,,2021-07-23,3.0
+476,Empleado 476,52.0,F,TI,Ciudad de México,13655.89,2018-09-03,3.0
+477,Empleado 477,55.0,F,Finanzas,Puebla,30632.23,2025-03-02,4.0
+478,Empleado 478,20.0,M,TI,Guadalajara,21135.83,2019-06-23,4.0
+479,Empleado 479,47.0,F,TI,Ciudad de México,23740.24,2022-04-28,1.0
+480,Empleado 480,24.0,M,Finanzas,Puebla,35954.68,2018-04-22,2.0
+481,Empleado 481,32.0,M,Ventas,Monterrey,31098.64,2016-04-27,3.0
+482,Empleado 482,54.0,M,Ventas,Monterrey,20160.61,2020-08-06,2.0
+483,Empleado 483,30.0,M,TI,Ciudad de México,18440.68,2025-03-22,1.0
+484,Empleado 484,53.0,M,Ventas,Puebla,20046.73,2021-03-13,
+485,Empleado 485,39.0,M,Finanzas,Monterrey,25059.39,2025-01-01,4.0
+486,Empleado 486,29.0,M,Operaciones,Puebla,21368.66,2021-06-25,3.0
+487,Empleado 487,34.0,M,Ventas,Puebla,-500.0,2025-09-03,2.0
+488,Empleado 488,42.0,F,Ventas,Ciudad de México,,2019-06-04,5.0
+489,Empleado 489,52.0,F,Ventas,Ciudad de México,21314.74,2022-12-25,1.0
+490,Empleado 490,45.0,M,Finanzas,,35797.53,2024-02-27,3.0
+491,Empleado 491,59.0,F,TI,Monterrey,22544.46,2026-02-22,5.0
+492,Empleado 492,56.0,M,FINANZAS,Guadalajara,32711.91,2016-10-02,5.0
+493,Empleado 493,51.0,F,Ventas,Guadalajara,24143.92,2017-04-20,2.0
+494,Empleado 494,45.0,F,TI,Monterrey,27777.76,2017-07-29,4.0
+495,Empleado 495,,M,Finanzas,,17652.33,2025-09-14,1.0
+496,Empleado 496,37.0,M,Finanzas,Ciudad de México,16877.44,2022-07-24,1.0
+497,Empleado 497,24.0,M,FINANZAS,Monterrey,,2015-11-08,2.0
+498,Empleado 498,35.0,F,Recursos Humanos,Puebla,27931.32,2020-02-03,5.0
+499,Empleado 499,58.0,M,Finanzas,Guadalajara,22241.54,2024-12-11,4.0
+500,Empleado 500,37.0,M,Operaciones,Guadalajara,14281.64,2024-10-23,3.0
+305,Empleado 305,42.0,M,Recursos Humanos,Ciudad de México,30696.07,2023-07-29,4.0
+341,Empleado 341,46.0,F,Finanzas,Guadalajara,29397.41,2015-10-24,3.0
+48,Empleado 48,57.0,M,Recursos Humanos,puebla,,2023-01-03,1.0
+68,Empleado 68,,F,Recursos Humanos,Monterrey,18832.49,2017-06-25,4.0
+480,Empleado 480,24.0,M,Finanzas,Puebla,35954.68,2018-04-22,2.0
+486,Empleado 486,29.0,M,Operaciones,Puebla,21368.66,2021-06-25,3.0
+311,Empleado 311,47.0,F,Finanzas,Ciudad de México,31720.42,2021-08-28,3.0
+32,Empleado 32,29.0,F,Ventas,Ciudad de México,22784.59,2016-10-22,4.0
+250,Empleado 250,21.0,F,Operaciones,Monterrey,11136.29,2017-01-13,
+91,Empleado 91,38.0,M,Finanzas,Monterrey,24467.03,N/A,5.0
+323,Empleado 323,45.0,F,Finanzas,Guadalajara,26945.2,2020-09-09,1.0
+169,Empleado 169,34.0,M,Operaciones,monterrey,29730.67,2018-04-11,2.0
+120,Empleado 120,24.0,F,Finanzas,Puebla,13611.34,2025-06-16,4.0
+67,Empleado 67,58.0,F,Operaciones,Puebla,24910.97,2021-08-04,5.0
+306,Empleado 306,25.0,M,Recursos Humanos,Ciudad de México,19750.33,2025-12-14,5.0
